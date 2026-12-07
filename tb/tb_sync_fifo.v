@@ -192,6 +192,7 @@ initial begin
             expected = ref_mem[rd_ptr_ref];
 
         @(posedge clk);
+        #1;
 
         //------------------------------------------
         // Scoreboard
